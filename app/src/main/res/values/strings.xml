@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAHAKEY</string>
+    <string name="logo_desc">MAHAKEY logo</string>
+    <string name="tagline">Speak freely. Type privately.</string>
+    <string name="subtype_en">English</string>
+    <string name="subtype_fa">فارسی</string>
+    <string name="subtype_es">Español</string>
+    <string name="subtype_hi">हिन्दी</string>
+    <string name="subtype_ar">العربية</string>
+    <string name="subtype_fr">Français</string>
+    <string name="subtype_pt">Português</string>
+    <string name="subtype_ru">Русский</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="done">Done</string>
+    <string name="auto_value">automatic</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">MAHAKEY</string>
+    <string name="onboarding_subtitle">Private, offline voice typing and a fast multilingual keyboard. Typing, suggestions and voice work without internet. No account, no ads, no tracking.</string>
+    <string name="onboarding_step_enable">1. Enable MAHAKEY</string>
+    <string name="onboarding_step_enable_desc">Open keyboard settings and turn on MAHAKEY.</string>
+    <string name="onboarding_step_select">2. Select MAHAKEY</string>
+    <string name="onboarding_step_select_desc">Choose MAHAKEY as your input method.</string>
+    <string name="onboarding_step_mic">3. Microphone for voice typing</string>
+    <string name="onboarding_step_mic_desc">The microphone is used only when you tap the voice button in the top toolbar. Audio never leaves the device.</string>
+    <string name="open_keyboard_settings">Open keyboard settings</string>
+    <string name="choose_keyboard">Choose keyboard</string>
+    <string name="allow_microphone">Allow microphone</string>
+    <string name="open_settings">Settings</string>
+    <string name="mic_allowed">Microphone allowed</string>
+    <string name="mic_denied">Microphone permission not granted</string>
+    <string name="try_it">Try MAHAKEY in any text field</string>
+
+    <!-- Settings -->
+    <string name="settings_title">MAHAKEY Settings</string>
+    <string name="section_general">General</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_keyboard">Keyboard</string>
+    <string name="section_voice">Voice</string>
+    <string name="section_privacy">Privacy</string>
+    <string name="section_languages">Languages</string>
+    <string name="section_about">About</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_navy">MAHAMIR Navy (default)</string>
+    <string name="theme_light">MAHAMIR Light</string>
+    <string name="theme_turquoise">MAHAMIR Turquoise</string>
+    <string name="key_height">Row height</string>
+    <string name="font_size">Key text size</string>
+    <string name="auto_row_height">Automatic row height (fit screen)</string>
+    <string name="auto_text_size">Automatic text size</string>
+    <string name="haptics">Haptic feedback</string>
+    <string name="key_sounds">Key sounds</string>
+    <string name="one_handed">One-handed mode</string>
+    <string name="voice_model">Voice model</string>
+    <string name="voice_model_mixed">Persian + English (mixed)</string>
+    <string name="voice_model_fa">Persian only</string>
+    <string name="voice_models_desc">Voice typing runs completely offline with the bundled TinyASR models. It is available for English and Persian.</string>
+    <string name="learning">Learn words I type</string>
+    <string name="learning_desc">Off by default. Words are stored only on this device.</string>
+    <string name="spelling">Spelling suggestions</string>
+    <string name="clear_data">Clear local data</string>
+    <string name="clear_data_desc">Removes learned words, settings and extracted models. Language packs are kept.</string>
+    <string name="language_packs">Language Manager</string>
+    <string name="language_manager_desc">Choose keyboard languages, see voice and translation status, and manage or download language packs.</string>
+    <string name="about">About MAHAKEY</string>
+    <string name="licenses">Open-source licenses</string>
+    <string name="version_label">Version 2.1.0</string>
+    <string name="about_text">MAHAKEY is a private, offline keyboard by MAHAMIR Agency.\n\n• Typing, suggestions and voice work offline\n• No account, no ads, no telemetry\n• Speech recognition by TinyASR (Apache-2.0) on the device\n• 8 keyboard layouts; voice for Persian and English\n• Internet is optional and used only for user-requested language-pack downloads\n\nmahamir.com</string>
+    <string name="cleared">Local data cleared</string>
+    <string name="privacy_note">Typing, suggestions and voice run on your device. Audio is not saved. Internet is used only if you choose to download a language pack. Password fields disable voice and suggestions.</string>
+
+    <!-- Languages / Language Manager -->
+    <string name="languages_title">Language Manager</string>
+    <string name="section_keyboard_languages">Keyboard languages</string>
+    <string name="section_translation">Offline translation</string>
+    <string name="translation_none">Not available: no verified offline translation model is bundled in this version.</string>
+    <string name="section_voice_models">Bundled voice models</string>
+    <string name="section_download">Download a language pack</string>
+    <string name="lang_keyboard_ready">keyboard ready</string>
+    <string name="lang_keyboard_missing">keyboard not available</string>
+    <string name="lang_voice_ready">voice ready</string>
+    <string name="lang_voice_missing">voice not available</string>
+    <string name="lang_translation_ready">translation ready</string>
+    <string name="lang_translation_missing">translation not available</string>
+    <string name="lang_active">Active</string>
+    <string name="lang_use">Use</string>
+    <string name="lang_favorite">Quick switch</string>
+    <string name="note_zh">needs a pinyin conversion engine</string>
+    <string name="note_ja">needs a kana-kanji conversion engine</string>
+    <string name="bundled_models">Bundled models</string>
+    <string name="imported_packs">Imported packs</string>
+    <string name="import_pack">Import language pack from file</string>
+    <string name="no_imported_packs">No imported language packs.</string>
+    <string name="pack_imported">Language pack imported</string>
+    <string name="pack_rejected">Pack rejected: %1$s</string>
+    <string name="pack_removed">Pack removed</string>
+    <string name="enable">Enable</string>
+    <string name="disable">Disable</string>
+    <string name="remove">Remove</string>
+    <string name="import_hint">Pack format: a .mhkp ZIP file with manifest.json and a verified TinyASR model file. No executable content is accepted.</string>
+    <string name="download_hint">Paste the HTTPS link of a .mhkp pack. The file is checked (manifest + SHA-256) before install. Typing and voice never use the internet.</string>
+    <string name="download_url_hint">https://…/pack.mhkp</string>
+    <string name="download_button">Download and install</string>
+    <string name="download_cancel">Cancel download</string>
+    <string name="download_starting">Starting download…</string>
+    <string name="download_progress">Downloading… %1$d%%</string>
+    <string name="download_installed">Language pack installed</string>
+    <string name="download_failed">Download failed: %1$s</string>
+    <string name="download_cancelled">Download cancelled</string>
+    <string name="storage_used">Storage used by models and packs: %1$s</string>
+
+    <!-- Voice -->
+    <string name="voice_listening">Listening…</string>
+    <string name="voice_processing">Recognizing…</string>
+    <string name="voice_loading">Loading model…</string>
+    <string name="voice_error_generic">Voice input error</string>
+    <string name="voice_mic_permission">Allow microphone access in MAHAKEY to use voice typing.</string>
+    <string name="voice_not_available">Voice input is not available in this field.</string>
+    <string name="voice_no_model">Voice model is not installed.</string>
+    <string name="voice_lang_unsupported">Voice typing is not available for %1$s yet.</string>
+    <string name="voice_undo">Undo voice</string>
+    <string name="voice_cancelled">Voice input cancelled</string>
+    <string name="sensitive_field">Private field: voice and suggestions are off</string>
+
+    <!-- Clipboard history -->
+    <string name="clipboard_title">Clipboard</string>
+    <string name="clipboard_empty">No clipboard items yet. Copy text, then open this panel.</string>
+    <string name="clipboard_clear">Clear all</string>
+    <string name="clipboard_clear_confirm">Tap again to clear</string>
+    <string name="clipboard_paste">Paste</string>
+    <string name="clipboard_close">Close</string>
+    <string name="clipboard_full_text">Full text</string>
+</resources>

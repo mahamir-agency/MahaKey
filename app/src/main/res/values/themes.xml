@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Mahakey" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mahamir_navy</item>
+        <item name="android:colorPrimary">@color/mahamir_navy</item>
+        <item name="android:colorAccent">@color/mahamir_cyan</item>
+        <item name="android:statusBarColor">@color/mahamir_navy</item>
+        <item name="android:navigationBarColor">@color/mahamir_navy</item>
+        <item name="android:textColorPrimary">@color/mahamir_white</item>
+        <item name="android:textColorSecondary">@color/mahamir_muted</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

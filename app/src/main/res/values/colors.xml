@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mahamir_navy">#FF071A2B</color>
+    <color name="mahamir_navy_surface">#FF0B2438</color>
+    <color name="mahamir_navy_key">#FF12314A</color>
+    <color name="mahamir_cyan">#FF22E5E8</color>
+    <color name="mahamir_cyan_secondary">#FF18C9D4</color>
+    <color name="mahamir_white">#FFFFFFFF</color>
+    <color name="mahamir_muted">#FF9FB6C8</color>
+    <color name="mahamir_danger">#FFFF4D5E</color>
+    <color name="mahamir_amber">#FFFFB020</color>
+    <color name="ic_launcher_background">#FF071A2B</color>
+</resources>

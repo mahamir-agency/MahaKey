@@ -1,0 +1,2 @@
+8746021063786859607107e21b0ddd19a2206b698509ff0ae09f77f79c05dde0  MAHAKEY-v2.1.0-release.apk
+01207aea84c0d5eda35ccc5cc22f3be8458787d5fe4ff4c32eecce7018ab72ef  MahaKey-Setup-0.1.3-x64.exe

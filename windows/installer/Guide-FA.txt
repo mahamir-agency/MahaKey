@@ -1,0 +1,10 @@
+﻿MahaKey 0.1.3 • Windows x64
+Open with Ctrl + Shift + M. Record or stop with Ctrl + Alt + Space while running, even when hidden. Recording only starts on request. Click FA to change the interface and use the speech dropdown separately. The widget remembers both languages. Both – and × hide the widget. To exit, right-click the tray icon and choose Exit. If the shortcut is busy, use the alternative shown at the bottom. Right-click the tray icon to turn Start with Windows on or off. Starting at sign-in does not turn on the microphone.
+Review the transcript, then use Insert or Copy. Insert replaces line breaks with spaces. Use Copy to keep paragraphs. New recordings append to existing text. Cancel restores the previous text. Save any needed text before exit.
+Run the same setup again to uninstall. This test build is unsigned. Audio is processed locally. The app stores preferences, not your recordings or transcripts. Copy places text on the Windows clipboard.
+
+مهاکی ۰.۱.۳ برای ویندوز ۶۴ بیتی
+با Ctrl + Shift + M برنامه را باز کن. وقتی برنامه فعال است، حتی اگر کنار ساعت جمع شده باشد، با Ctrl + Alt + Space ضبط را شروع یا متوقف کن. با FA یا EN زبان رابط را عوض کن. زبان گفتار را جداگانه از فهرست کنار ضبط انتخاب کن. تنظیم هر دو زبان حفظ می‌شود.
+با خط تیره یا × ویجت را پنهان کن. برای خروج از منوی کنار ساعت گزینه خروج را بزن. اگر کلید اول درگیر باشد کلید جایگزین پایین ویجت دیده می‌شود. برای تغییر اجرای خودکار روی نماد کنار ساعت راست‌کلیک کن. هنگام ورود به ویندوز، میکروفون روشن نمی‌شود.
+پیش از درج، متن را بررسی کن. ضبط بعدی به متن قبلی اضافه می‌شود و لغو، متن قبلی را برمی‌گرداند. برای حفظ بندها از کپی استفاده کن. هر ضبط تا پنج دقیقه است. پیش از خروج متن لازم را بردار.
+برنامه گفتار را روی دستگاه پردازش می‌کند. فایل صوتی و تاریخچهٔ متن ذخیره نمی‌شود. کپی، متن را به کلیپ‌بورد ویندوز می‌فرستد. برای حذف، برنامه را ببند و همین فایل نصب را دوباره اجرا کن. این نسخه امضای دیجیتال ندارد.

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  MAHAKEY - privacy-first offline AI keyboard.
+  Permissions:
+    RECORD_AUDIO - user-initiated voice typing only.
+    VIBRATE      - haptic feedback.
+    INTERNET     - ONLY for a language-pack download that the user starts
+                   explicitly in the Language Manager (HTTPS, SHA-256 checked).
+  Typing, suggestions, voice and translation never use the network.
+  There is no cloud fallback, no ads, no analytics and no telemetry.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <application
+        android:name=".MahakeyApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Mahakey"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LanguagePacksActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LicensesActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".ime.MahakeyImeService"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+    </application>
+</manifest>
